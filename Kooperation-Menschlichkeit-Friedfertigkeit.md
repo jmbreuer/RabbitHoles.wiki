@@ -24,6 +24,7 @@ In gewissem Kontrast dazu, selbst aus klassisch spieltheoretischen/utilitaristis
   * etliche weiterführende Quellen ebendort
 
 Darstellung verschiedener Spielvarianten; vgl auch Daniel Schmachtenberger, "Do you play to win, or do you play to continue playing the game?"
+  * [Artikel von BBC](https://www.bbc.com/worklife/article/20170728-monopoly-was-invented-to-demonstrate-the-evils-of-capitalism) zum Brettspiel Monopoly als Demonstration der Selbstzerstörung in der Annahme, aus purem Eigennutz könne Gemeinwohl erwachsen
 
 Es wird der sogar utilitaristische Nutzen von Vorschüssen an Freundlichkeit, Vertrauen und Vergebung demonstriert.
 

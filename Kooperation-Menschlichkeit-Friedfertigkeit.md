@@ -16,6 +16,12 @@ Schöpfer des schönen Begriffs der 'KybernEthik', aus einem Verständnis der ü
 
 * Film [Tanz mit der Welt](https://youtu.be/RNdTrdi5nG4) (1997(?))
 
+## Bedeutung von Gewalt im Kontext von toxischer bzw gesunder 'Männlichkeit'
+
+* ARD-Dokumentation [Mannomann! Moderne Männer, wo seid ihr?](https://www.ardmediathek.de/video/rabiat-by-y-kollektiv/mannomann-moderne-maenner-wo-seid-ihr/ard/Y3JpZDovL3JhZGlvYnJlbWVuLmRlLzdkODczN2FiLTZiYTQtNDkzMy1iN2I2LTg2NDA2ZTI2ZWNjMC9lcGlzb2RlL3VybjphcmQ6c2hvdzplMWM3NTc0YjYwZDVjODA0)
+
+Besonders Philipp, der aus einem Leben als Schläger im rechten Milieu zu einer versöhnlicheren Einstellung und Bewusstheit gefunden hat, ist im Bezug auf Zugänge zur Friedfertigkeit sehr interessant.
+
 ## Spieltheorie
 
 In gewissem Kontrast dazu, selbst aus klassisch spieltheoretischen/utilitaristischen Überlegungen folgt die Kooperation als 'beste'/zweckmäßigste Handlungsstrategie:
